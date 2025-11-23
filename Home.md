@@ -8,23 +8,23 @@ This module covers the fundamentals of Computer Vision and Image Classification 
 
 ## Contents
 
-### 1. [[Computer Vision Introduction](https://claude.ai/chat/Computer-Vision-Introduction)](Computer-Vision-Introduction)
+### 1. Computer-Vision-Introduction
 - Human vs Computer Vision
 - Computer Vision Applications
 - Face Recognition, Object Detection, Image Classification, Medical Imaging, Quality Control, Gesture Recognition, Autonomous Vehicles
 
-### 2. [[Digital Image Representation](https://claude.ai/chat/Digital-Image-Representation)](Digital-Image-Representation)
+### 2. Digital-Image-Representation
 - Pixels and Image Resolution
 - Color Representation (RGB, HSV, HSL)
 - RGB Matrix in Digital Images
 - Basic Image Processing Techniques
 
-### 3. [[Data Preparation](https://claude.ai/chat/Data-Preparation)](Data-Preparation)
+### 3. Data-Preparation
 - Preprocessing
 - Data Augmentation
 - Dataset Organization
 
-### 4. [[Convolution and CNN Components](https://claude.ai/chat/Convolution-and-CNN-Components)](Convolution-and-CNN-Components)
+### 4. (Convolution-and-CNN-Components)
 - Convolution Process and Filters/Kernels
 - Feature Maps
 - Main CNN Components:
@@ -35,7 +35,7 @@ This module covers the fundamentals of Computer Vision and Image Classification 
   - Fully Connected Layer
   - Dropout Layer
 
-### 5. [[Model Optimization](https://claude.ai/chat/Model-Optimization)](Model-Optimization)
+### 5. (Model-Optimization)
 - Underfitting and Overfitting
 - Regularization
 - Hyperparameter Tuning
